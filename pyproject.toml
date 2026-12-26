@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+authors = [{name = "ALivingFridge"}]
+maintainers = [{name = "ALivingFridge"}]
+name = "llm-eval-audit"
+version = "0.1.0rc1"
+description = "Batch evaluation, bounded recovery and read-only artifact checks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.scripts]
+llm-audit = "llm_eval_audit.cli:main"
+
+[tool.setuptools]
+packages = ["llm_eval_audit"]
+package-dir = {llm_eval_audit = "."}
+include-package-data = false
+
+[tool.setuptools.package-data]
+llm_eval_audit = ["data/prompts/*.jsonl", "examples/offline.json", "examples/expected.json", "examples/candidate.jsonl", "configs/api.example.json"]

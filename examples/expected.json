@@ -1,0 +1,49 @@
+[
+  {
+    "stage": "baseline",
+    "simulated_calls": 2,
+    "integrity": "warning",
+    "counts": {
+      "ok": 2
+    },
+    "issues": [
+      "generation_seed_backend_application_unverified"
+    ]
+  },
+  {
+    "stage": "interrupted",
+    "simulated_calls": 2,
+    "integrity": "error",
+    "counts": {
+      "incomplete_artifact": 1,
+      "ok": 1
+    },
+    "issues": [
+      "latest_attempt_missing_result",
+      "generation_seed_backend_application_unverified",
+      "review_record_paths_unmatched"
+    ]
+  },
+  {
+    "stage": "recovered",
+    "simulated_calls": 3,
+    "integrity": "warning",
+    "counts": {
+      "ok": 2
+    },
+    "issues": [
+      "generation_seed_backend_application_unverified"
+    ]
+  },
+  {
+    "stage": "resume_again",
+    "simulated_calls": 3,
+    "integrity": "warning",
+    "counts": {
+      "ok": 2
+    },
+    "issues": [
+      "generation_seed_backend_application_unverified"
+    ]
+  }
+]

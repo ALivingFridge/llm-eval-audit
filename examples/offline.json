@@ -1,0 +1,8 @@
+{
+  "backend": "openai_chat",
+  "base_url": "http://127.0.0.1:1/v1",
+  "model_id": "synthetic-target",
+  "retry_policy": {"version":"target-retry-v1","terminal_retry_limit":0,"recovery_retry_limit":2},
+  "generation": {"temperature": 0, "max_tokens": 20, "seed": 17},
+  "model_metadata": {"revision_or_hash": "demo", "quantization": "synthetic"}
+}

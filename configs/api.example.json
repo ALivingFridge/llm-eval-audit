@@ -1,0 +1,23 @@
+{
+  "backend": "openai_chat",
+  "base_url": "http://127.0.0.1:1234/v1",
+  "model_id": "REPLACE_WITH_EXACT_MODEL_ID",
+  "api_key_env": null,
+  "timeout_seconds": 180,
+  "require_pairs": true,
+  "shuffle_seed": 0,
+  "system_prompt": null,
+  "generation": {
+    "temperature": 0,
+    "top_p": 1,
+    "max_tokens": 512,
+    "seed": null
+  },
+  "model_metadata": {
+    "full_name": null,
+    "revision_or_hash": null,
+    "quantization": null,
+    "runtime": null,
+    "context_length": null
+  }
+}
